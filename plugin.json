@@ -1,0 +1,19 @@
+{
+  "id": "modo-polls",
+  "name": "Modo Polls",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-polls",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-polls.php",
+  "license": "MIT",
+  "description": "Ankiety i sondy z wieloma pytaniami, wynikami na żywo, blokadą wielokrotnego głosowania i eksportem CSV.",
+  "description_en": "Polls and surveys with multiple questions, live results, duplicate protection and CSV export.",
+  "languages": ["pl", "en"],
+  "tags": ["polls", "surveys", "feedback", "voting", "csv"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
