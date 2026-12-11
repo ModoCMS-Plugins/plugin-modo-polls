@@ -135,6 +135,10 @@ a successful response and after admin changes.
 
 ---
 
+## Credits
+
+- **Polling & Questionnaire Surveys** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 9. License
 
 MIT — see [LICENSE](LICENSE).

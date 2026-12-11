@@ -136,6 +136,10 @@ odpowiedzi i po zmianach w panelu cache jest czyszczony.
 
 ---
 
+## Inspiracja
+
+- **Polling & Questionnaire Surveys** — **risingisland**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Polling_Surveys). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 9. Licencja
 
 MIT — szczegóły w pliku [LICENSE](LICENSE).

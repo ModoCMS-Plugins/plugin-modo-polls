@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-polls
  * Text Domain: modo-polls
+ * Credits: Polling & Questionnaire Surveys by risingisland (functional inspiration).
  *
  * @package ModoPolls
  */
